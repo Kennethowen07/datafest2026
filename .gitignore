@@ -1,0 +1,22 @@
+# SVH dataset, never commit
+data/
+*.csv
+*.parquet
+
+# generated charts (not pushed; regenerate by re-running the notebook)
+charts/
+*.png
+
+# python / jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# os / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
